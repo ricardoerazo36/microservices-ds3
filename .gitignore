@@ -1,0 +1,32 @@
+gitignore
+# Archivos específicos de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/  # Ignorar el caché de pytest que se ve en tu imagen
+
+# Entornos Virtuales (excluye las carpetas .venv visibles en tu imagen)
+.venv/
+env/
+venv/
+ENV/
+
+# Archivos de configuración y de entorno sensibles
+# Ignora cualquier archivo que contenga secretos o variables de entorno (.env)
+.env
+.env.*
+instance/
+.secrets
+
+# Configuración del IDE (VS Code)
+# Ignora la carpeta .vscode/ que se ve en tu imagen
+.vscode/
+
+# Archivos específicos del Sistema Operativo
+.DS_Store      # macOS
+Thumbs.db      # Windows
+
+# Registros y archivos temporales
+logs/
+*.log
+*.tmp
